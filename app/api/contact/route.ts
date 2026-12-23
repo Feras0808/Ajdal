@@ -6,7 +6,7 @@ const SMTP_PORT = Number(process.env.SMTP_PORT || 587);
 const SMTP_USER = process.env.SMTP_USER;
 const SMTP_PASSWORD = process.env.SMTP_PASSWORD;
 
-const ADMIN_EMAIL = "erp.admin@optimizedholding.com.qa";
+const ADMIN_EMAIL = process.env.AJDAL_RECIPIENT_EMAIL || "jehad.alqudah@optimizedholding.com.qa";
 
 const transporter = nodemailer.createTransport({
   host: SMTP_HOST,
