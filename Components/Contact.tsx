@@ -173,7 +173,7 @@ export default function Contact() {
                   <p className="mt-2 text-sm leading-7 text-neutral-300">
                     Saturday – Thursday
                     <br />
-                    8:00 AM – 6:00 PM
+                    10:00 AM – 7:00 PM
                   </p>
 
                 </div>
