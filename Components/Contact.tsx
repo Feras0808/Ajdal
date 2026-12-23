@@ -15,22 +15,22 @@ const contactDetails = [
   {
     icon: Phone,
     title: "Phone",
-    value: "+974 3020 1116",
-    href: "tel:+97430201116",
+    value: "+974 5057 3333",
+    href: "tel:+97450573333",
     external: false,
   },
   {
     icon: MessageCircle,
     title: "WhatsApp",
-    value: "+974 3020 1116",
-    href: "https://wa.me/97430201116",
+    value: "+974 5057 3333",
+    href: "https://wa.me/97450573333",
     external: true,
   },
   {
     icon: Mail,
     title: "Email",
-    value: "ahmad.aljabri@optimizedautomotive.com.qa",
-    href: "mailto:ahmad.aljabri@optimizedautomotive.com.qa",
+    value: "jehad.alqudah@optimizedholding.com.qa",
+    href: "mailto:jehad.alqudah@optimizedholding.com.qa",
     external: false,
   },
   {
