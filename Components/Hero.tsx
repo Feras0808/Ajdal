@@ -46,7 +46,7 @@ export default function Hero() {
           </h1>
 
           <p className="mt-7 max-w-2xl text-base leading-8 text-neutral-200 md:text-lg">
-          Professional automotive painting, body repair, and refinishing solutions delivered with precision, advanced technology, and meticulous attention to detail.
+            Professional automotive painting, body repair, and refinishing solutions delivered with precision, advanced technology, and meticulous attention to detail.
           </p>
 
           <div className="mt-8 grid max-w-2xl gap-3 sm:grid-cols-2">
@@ -93,11 +93,10 @@ export default function Hero() {
           {statistics.map((statistic, index) => (
             <div
               key={statistic.label}
-              className={`px-8 py-7 ${
-                index !== statistics.length - 1
+              className={`px-8 py-7 ${index !== statistics.length - 1
                   ? "border-r border-neutral-200"
                   : ""
-              }`}
+                }`}
             >
               <p className="text-3xl font-semibold text-[#0F4545]">
                 {statistic.value}
