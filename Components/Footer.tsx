@@ -121,7 +121,7 @@ export default function Footer() {
               className="flex items-center gap-3 text-sm text-neutral-300 transition hover:text-[#BD9872]"
             >
               <Phone size={19} className="shrink-0 text-[#BD9872]" />
-              +974 3020 1116
+              +974 5057 3333
             </a>
 
             <a
@@ -129,7 +129,7 @@ export default function Footer() {
               className="flex items-center gap-3 text-sm text-neutral-300 transition hover:text-[#BD9872]"
             >
               <Mail size={19} className="shrink-0 text-[#BD9872]" />
-              ahmad.aljabri@optimizedautomotive.com.qa
+              jehad.alqudah@optimizedholding.com.qa
             </a>
           </div>
         </div>
@@ -142,17 +142,17 @@ export default function Footer() {
             reserved.
           </p>
 
-         <p>
-  A Company Owned By{" "}
-  <a
-    href="https://www.optimizedholding.com.qa"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="text-[#BD9872] hover:underline"
-  >
-    Optimized Holding
-  </a>
-</p>
+          <p>
+            A Company Owned By{" "}
+            <a
+              href="https://www.optimizedholding.com.qa"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#BD9872] hover:underline"
+            >
+              Optimized Holding
+            </a>
+          </p>
         </div>
       </div>
     </footer>
